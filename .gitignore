@@ -1,0 +1,11 @@
+# Raw data - download from Stats NZ, see data/README.md
+data/*.csv
+data/*.zip
+
+# Excel working files and lock files
+*.xlsx
+~$*
+
+# OS noise
+.DS_Store
+Thumbs.db
